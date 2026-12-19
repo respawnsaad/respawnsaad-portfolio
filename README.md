@@ -11,11 +11,11 @@
 
 Portfolio website for Muhammad Saad Ranjha — social media management & short-form video for brands.
 
-**Live site:** https://needcraft.pages.dev/
+**GitHub:** https://github.com/respawnsaad
 
 ## What it is
 
-A single-page portfolio presenting the content systems I run daily for NeedCraft — social media management and AI-assisted short-form video, proven on my own 9-platform operation.
+A single-page portfolio presenting Muhammad Saad Ranjha (RespawnSaad) — IT support, PC building, and honest gaming PC advice in Urdu from Rawalpindi, Pakistan.
 
 ## What's inside
 
@@ -32,5 +32,4 @@ HTML · CSS · Vanilla JavaScript — no framework, fast and lightweight.
 ## Contact
 
 - Email: saadranjha5@gmail.com
-- LinkedIn: https://www.linkedin.com/in/saad-ranjha-needcraft
-- Portfolio: https://needcraft.pages.dev/
+- Portfolio: https://github.com/respawnsaad/respawnsaad-portfolio
